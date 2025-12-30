@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build tlang",
+      "type": "shell",
+      "command": "C:/msys64/clang64/bin/clang.exe",
+      "args": [
+        "-Isrc",
+        "-Iinclude",
+        "src/main.c",
+        "src/lexer.c",
+        "-o",
+        "build/tlang.exe"
+      ],
+      "options": { "cwd": "${workspaceFolder}" },
+      "problemMatcher": ["$gcc"],
+      "group": { "kind": "build", "isDefault": true }
+    }
+  ]
+}

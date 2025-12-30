@@ -1,0 +1,15 @@
+{
+  "configurations": [
+    {
+      "name": "tlang",
+      "compilerPath": "C:/msys64/clang64/bin/clang.exe",
+      "cStandard": "c11",
+      "intelliSenseMode": "windows-clang-x64",
+      "includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/src"
+      ]
+    }
+  ],
+  "version": 4
+}
